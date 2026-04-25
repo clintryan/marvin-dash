@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-04-25T08:00:00Z",
+  "personal": {
+    "greeting_name": "Siobhán",
+    "location": "Chiang Mai",
+    "mood": {
+      "today_score": 7,
+      "mood_streak": 4,
+      "last_journal_snippet": "Had a tough morning with Year 4 but the afternoon turned around. Feeling more settled now.",
+      "logged_today": true
+    },
+    "health": {
+      "activity_rings": {
+        "move": { "current": 420, "goal": 500 },
+        "exercise": { "current": 28, "goal": 30 },
+        "stand": { "current": 10, "goal": 12 }
+      },
+      "sleep_hours": 7.3,
+      "drinks_today": 1,
+      "last_meal": "7:45pm",
+      "fasting_hours": 12,
+      "workout_done": true
+    },
+    "agenda": [
+      { "time": "8:00am", "label": "Grade 3 Literacy", "type": "cmis" },
+      { "time": "10:30am", "label": "Grade 5 Maths", "type": "cmis" },
+      { "time": "4:00pm", "label": "FluentRx · Wesley", "type": "fluent_rx" },
+      { "time": "5:00pm", "label": "FluentRx · Andrew", "type": "fluent_rx" }
+    ],
+    "wins": {
+      "week_of": "2026-04-21",
+      "items": [
+        "Stayed patient with the difficult student in Year 4",
+        "Hit water goal 3 days in a row",
+        "Finished lesson plans a day early"
+      ],
+      "intention": "Be present in the classroom, not just physically there.",
+      "last_updated": "2026-04-24"
+    }
+  },
+  "teaching": {
+    "fluent_rx": {
+      "sessions_this_month": 14,
+      "sessions_last_month": 11,
+      "upcoming": [
+        { "day": "Mon", "time": "4:00pm", "student": "Wesley" },
+        { "day": "Mon", "time": "5:00pm", "student": "Andrew" },
+        { "day": "Wed", "time": "4:00pm", "student": "Nick" }
+      ],
+      "report_status": [
+        { "student": "Wesley", "filed": true },
+        { "student": "Andrew", "filed": true },
+        { "student": "Nick", "filed": false }
+      ]
+    },
+    "cmis": {
+      "stress_level": 3,
+      "class_notes": [
+        { "date": "2026-04-24", "text": "Year 4 group was very disruptive. One student in particular needs a conversation with the coordinator." },
+        { "date": "2026-04-23", "text": "Great session with Grade 3 — they really responded to the paired reading activity." },
+        { "date": "2026-04-22", "text": "Assessment marking done for all Grade 5 units." }
+      ],
+      "prep_checklist": [
+        { "label": "Grade 3 Literacy — Week 4 plan", "done": true },
+        { "label": "Grade 5 Maths — fractions unit intro", "done": true },
+        { "label": "Year 4 behaviour plan — coordinator draft", "done": false },
+        { "label": "Parent communication — reading logs", "done": false }
+      ]
+    }
+  }
+}
